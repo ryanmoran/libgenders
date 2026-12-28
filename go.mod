@@ -3,7 +3,7 @@ module github.com/ryanmoran/libgenders
 go 1.26.7
 
 require (
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.4
 	github.com/sclevine/spec v1.4.0
 )
 
